@@ -1,6 +1,5 @@
-
 title: Dennis Kontic Cybersecurity Lab Portfolio
-description: Hands on blue team, DFIR, SOC analysis, threat hunting, malware analysis, and detection engineering projects.
+description: Hands on blue team, DFIR, SOC analysis, vulnerability management, endpoint security, detection engineering, and AI security projects.
 theme: minima
 markdown: kramdown
 baseurl: "/cybersecurity-lab-portfolio"
