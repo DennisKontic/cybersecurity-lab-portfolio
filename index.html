@@ -8,7 +8,7 @@
 
   <meta
     name="description"
-    content="Dennis Kontic cybersecurity lab portfolio focused on blue team, SOC analysis, DFIR, threat hunting, malware analysis, threat intelligence, and detection engineering."
+    content="Dennis Kontic cybersecurity lab portfolio focused on blue team operations, SOC analysis, DFIR, detection engineering, vulnerability management, endpoint security, and AI security."
   />
 
   <style>
@@ -27,13 +27,8 @@
       --shadow: rgba(0, 0, 0, 0.38);
     }
 
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
@@ -46,15 +41,8 @@
       line-height: 1.7;
     }
 
-    a {
-      color: var(--blue);
-      text-decoration: none;
-    }
-
-    a:hover {
-      color: #7dd3fc;
-      text-decoration: underline;
-    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { color: #7dd3fc; text-decoration: underline; }
 
     .page {
       max-width: 1180px;
@@ -81,22 +69,9 @@
       gap: 1rem;
     }
 
-    .brand {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.2;
-    }
-
-    .brand strong {
-      color: #ffffff;
-      font-size: 1rem;
-      letter-spacing: 0.2px;
-    }
-
-    .brand span {
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
+    .brand { display: flex; flex-direction: column; line-height: 1.2; }
+    .brand strong { color: #ffffff; font-size: 1rem; letter-spacing: 0.2px; }
+    .brand span { color: var(--muted); font-size: 0.85rem; }
 
     .nav-links {
       display: flex;
@@ -105,15 +80,8 @@
       font-size: 0.95rem;
     }
 
-    .nav-links a {
-      color: var(--muted);
-      font-weight: 700;
-    }
-
-    .nav-links a:hover {
-      color: var(--blue);
-      text-decoration: none;
-    }
+    .nav-links a { color: var(--muted); font-weight: 700; }
+    .nav-links a:hover { color: var(--blue); text-decoration: none; }
 
     .hero {
       margin-top: 2rem;
@@ -140,11 +108,7 @@
       pointer-events: none;
     }
 
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      max-width: 900px;
-    }
+    .hero-content { position: relative; z-index: 1; max-width: 900px; }
 
     .eyebrow {
       display: inline-flex;
@@ -176,12 +140,7 @@
       margin: 0 0 1rem;
     }
 
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.85rem;
-      margin-top: 1.5rem;
-    }
+    .button-row { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 1.5rem; }
 
     .button {
       display: inline-flex;
@@ -195,50 +154,26 @@
       transition: transform 0.18s ease, background 0.18s ease, border 0.18s ease;
     }
 
-    .button:hover {
-      transform: translateY(-2px);
-      text-decoration: none;
-    }
-
-    .button-primary {
-      color: #06111d;
-      background: var(--blue);
-      border-color: var(--blue);
-    }
-
-    .button-primary:hover {
-      color: #06111d;
-      background: #7dd3fc;
-    }
-
-    .button-secondary {
-      color: var(--text);
-      background: rgba(255, 255, 255, 0.04);
-    }
-
-    .button-secondary:hover {
-      color: var(--text);
-      border-color: var(--blue);
-      background: rgba(56, 189, 248, 0.10);
-    }
+    .button:hover { transform: translateY(-2px); text-decoration: none; }
+    .button-primary { color: #06111d; background: var(--blue); border-color: var(--blue); }
+    .button-primary:hover { color: #06111d; background: #7dd3fc; }
+    .button-secondary { color: var(--text); background: rgba(255, 255, 255, 0.04); }
+    .button-secondary:hover { color: var(--text); border-color: var(--blue); background: rgba(56, 189, 248, 0.10); }
 
     .stats-grid,
-    .project-grid {
+    .project-grid,
+    .professional-grid {
       display: grid;
       gap: 1rem;
     }
 
-    .stats-grid {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      margin: 1.5rem 0 2rem;
-    }
-
-    .project-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+    .stats-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 1.5rem 0 2rem; }
+    .project-grid,
+    .professional-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
     .stat-card,
-    .project-card {
+    .project-card,
+    .professional-card {
       background: linear-gradient(145deg, rgba(13, 24, 41, 0.96), rgba(19, 35, 59, 0.90));
       border: 1px solid var(--border);
       border-radius: 18px;
@@ -246,32 +181,19 @@
       box-shadow: 0 14px 35px var(--shadow);
     }
 
-    .stat-card strong {
-      display: block;
-      color: #ffffff;
-      font-size: 1.35rem;
-      margin-bottom: 0.35rem;
-    }
+    .stat-card strong { display: block; color: #ffffff; font-size: 1.35rem; margin-bottom: 0.35rem; }
 
     .stat-card span,
     .project-card p,
+    .professional-card p,
+    .professional-card li,
     .section-lead,
-    .focus-list li {
-      color: var(--muted);
-    }
+    .focus-list li { color: var(--muted); }
 
-    .focus-list {
-      margin: 0.85rem 0 0;
-      padding-left: 1.1rem;
-    }
+    .focus-list { margin: 0.85rem 0 0; padding-left: 1.1rem; }
+    .focus-list li { margin-bottom: 0.25rem; }
 
-    .focus-list li {
-      margin-bottom: 0.25rem;
-    }
-
-    section {
-      margin-top: 2.5rem;
-    }
+    section { margin-top: 2.5rem; scroll-margin-top: 90px; }
 
     h2 {
       color: #ffffff;
@@ -292,23 +214,14 @@
       box-shadow: 0 0 18px rgba(56, 189, 248, 0.75);
     }
 
-    h3 {
-      color: #ffffff;
-      margin: 0 0 0.55rem;
-      font-size: 1.16rem;
-    }
+    h3 { color: #ffffff; margin: 0 0 0.55rem; font-size: 1.16rem; }
+    .section-lead { max-width: 920px; margin-bottom: 1.1rem; }
 
-    .section-lead {
-      max-width: 900px;
-      margin-bottom: 1.1rem;
-    }
+    .project-card,
+    .professional-card { position: relative; overflow: hidden; }
 
-    .project-card {
-      position: relative;
-      overflow: hidden;
-    }
-
-    .project-card::after {
+    .project-card::after,
+    .professional-card::after {
       content: "";
       position: absolute;
       top: 0;
@@ -319,12 +232,9 @@
       pointer-events: none;
     }
 
-    .project-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin-bottom: 0.75rem;
-    }
+    .featured .project-card { border-color: rgba(56, 189, 248, 0.38); }
+
+    .project-meta { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.75rem; }
 
     .chip {
       color: #bfdbfe;
@@ -336,8 +246,16 @@
       font-weight: 800;
     }
 
-    .project-card a {
-      font-weight: 800;
+    .project-card a { font-weight: 800; }
+    .professional-card ul { padding-left: 1.15rem; margin-bottom: 0.6rem; }
+
+    .privacy-note {
+      margin-top: 1rem;
+      border-left: 3px solid var(--green);
+      background: var(--green-soft);
+      padding: 0.9rem 1rem;
+      color: var(--muted);
+      border-radius: 0 12px 12px 0;
     }
 
     .notice {
@@ -358,18 +276,10 @@
 
     @media (max-width: 920px) {
       .stats-grid,
-      .project-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .nav-inner {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .hero {
-        padding: 1.5rem;
-      }
+      .project-grid,
+      .professional-grid { grid-template-columns: 1fr; }
+      .nav-inner { align-items: flex-start; flex-direction: column; }
+      .hero { padding: 1.5rem; }
     }
   </style>
 </head>
@@ -383,10 +293,11 @@
       </div>
 
       <nav class="nav-links">
-        <a href="#projects">Projects</a>
+        <a href="#featured">Featured</a>
+        <a href="#professional-work">Professional Work</a>
+        <a href="#projects">All Projects</a>
         <a href="https://denniskontic.github.io/whoami/">Main Portfolio</a>
         <a href="https://github.com/DennisKontic">GitHub</a>
-        <a href="https://www.youtube.com/@DonkeySec">YouTube</a>
       </nav>
     </div>
   </header>
@@ -394,22 +305,22 @@
   <main class="page">
     <section class="hero">
       <div class="hero-content">
-        <div class="eyebrow">Blue Team</div>
+        <div class="eyebrow">Blue Team · DFIR · Detection · AI Security</div>
 
         <h1>Dennis Kontic Cybersecurity Lab Portfolio</h1>
 
         <p>
-          Welcome to my cybersecurity project portfolio. This site highlights hands on technical work across SOC analysis, digital forensics, incident response, malware analysis, threat intelligence, and detection engineering.
+          Welcome to my cybersecurity project portfolio. This site highlights hands on technical work across SOC analysis, digital forensics, incident response, malware analysis, detection engineering, vulnerability management, endpoint security, and AI security.
         </p>
 
         <p>
-          My goal is to show practical cybersecurity skills beyond certifications by documenting how I investigate alerts, reconstruct attacks, analyze evidence, map activity to MITRE ATT&CK, and communicate findings clearly.
+          My goal is to show practical cybersecurity skills beyond certifications by documenting how I investigate alerts, reconstruct attacks, analyze evidence, map activity to MITRE ATT&CK, evaluate security controls, and communicate findings clearly.
         </p>
 
         <div class="button-row">
-          <a class="button button-primary" href="#projects">View Projects</a>
+          <a class="button button-primary" href="#featured">View Featured Projects</a>
+          <a class="button button-secondary" href="#professional-work">Professional Security Work</a>
           <a class="button button-secondary" href="https://denniskontic.github.io/whoami/">Main Portfolio</a>
-          <a class="button button-secondary" href="https://www.youtube.com/@DonkeySec">DonkeySec YouTube</a>
         </div>
       </div>
     </section>
@@ -427,7 +338,7 @@
 
       <div class="stat-card">
         <strong>DFIR</strong>
-        <span>Windows artifacts, memory analysis, and malware triage.</span>
+        <span>Windows artifacts, memory analysis, network forensics, and malware triage.</span>
         <ul class="focus-list">
           <li>Digital forensics</li>
           <li>Memory analysis</li>
@@ -436,22 +347,22 @@
       </div>
 
       <div class="stat-card">
-        <strong>Detection</strong>
-        <span>MITRE mapping, alert logic, and investigation workflows.</span>
+        <strong>Detection Engineering</strong>
+        <span>MITRE mapping, alert logic, SIEM workflows, and defensive gap analysis.</span>
         <ul class="focus-list">
-          <li>Detection engineering</li>
-          <li>Threat intelligence</li>
-          <li>Web security</li>
+          <li>Detection logic</li>
+          <li>SIEM investigation</li>
+          <li>ATT&CK coverage</li>
         </ul>
       </div>
 
       <div class="stat-card">
-        <strong>Content</strong>
-        <span>Technical writeups and DonkeySec YouTube walkthroughs.</span>
+        <strong>AI & Endpoint Security</strong>
+        <span>AI application security concepts, EDR analysis, vulnerability management, and endpoint defense.</span>
         <ul class="focus-list">
-          <li>Lab documentation</li>
-          <li>Project walkthroughs</li>
-          <li>Defensive security education</li>
+          <li>AI security testing</li>
+          <li>Endpoint investigation</li>
+          <li>Vulnerability management</li>
         </ul>
       </div>
     </div>
@@ -464,194 +375,33 @@
       </p>
 
       <p class="section-lead">
-        The main purpose of this site is to show how I think as a blue team analyst. Instead of only listing certifications, this portfolio shows investigations, case notes, detection logic, forensic analysis, threat intelligence research, and technical walkthroughs that demonstrate applied skill.
+        The main purpose of this site is to show how I think as a security analyst. Instead of only listing certifications, this portfolio shows investigations, case notes, detection logic, forensic analysis, threat intelligence research, AI security study, and technical walkthroughs that demonstrate applied skill.
       </p>
     </section>
 
-    <section id="projects">
-      <h2>All Technical Projects</h2>
-
-      <p class="section-lead">
-        These projects document hands on defensive security work across lab environments, public training platforms, personal research, and sanitized professional experience.
-      </p>
+    <section id="featured" class="featured">
+      <h2>Featured Projects</h2>
+      <p class="section-lead">These four projects best represent the depth of my defensive security work across detection engineering, incident response, SOC analysis, and malware investigation.</p>
 
       <div class="project-grid">
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">DFIR</span>
-            <span class="chip">Windows Logs</span>
-          </div>
-          <h3>Deep Blue Investigation</h3>
-          <p>Windows event log investigation involving suspicious process execution, Meterpreter style activity, service creation, and local account persistence.</p>
-         <a href="./projects/btlo_deep_blue_investigation_updated.html">View project</a>
-        </article>
-<article class="project-card">
-  <div class="project-meta">
-    <span class="chip">Certification Lab</span>
-    <span class="chip">HTB CDSA</span>
-  </div>
-  <h3>HTB CDSA Enterprise Intrusion Analysis</h3>
-  <p>Hands on defensive security certification project focused on enterprise intrusion analysis, incident response, evidence correlation, and professional reporting.</p>
-  <a href="./projects/htb-cdsa-enterprise-intrusion-analysis.html">View project</a>
-</article>
-
-<article class="project-card">
-  <div class="project-meta">
-    <span class="chip">Certification Lab</span>
-    <span class="chip">BTL1</span>
-  </div>
-  <h3>Blue Team Level 1 BTL1</h3>
-  <p>Blue team certification lab covering phishing analysis, SIEM investigations, digital forensics, incident response, threat intelligence, and defensive reporting.</p>
-  <a href="./projects/blue-team-level-1-btl1.html">View project</a>
-</article>
-
-<article class="project-card">
-  <div class="project-meta">
-    <span class="chip">Certification Lab</span>
-    <span class="chip">CCDL1</span>
-  </div>
-  <h3>CCDL1 SOC Analyst Certification</h3>
-  <p>SOC analyst certification lab covering alert triage, cloud log review, AWS log analysis, threat detection, incident workflow, and investigation reporting.</p>
-  <a href="./projects/ccdl1_soc_analyst_certification.html">View project</a>
-</article>
-
-<article class="project-card">
-  <div class="project-meta">
-    <span class="chip">Certification Lab</span>
-    <span class="chip">SAL1</span>
-  </div>
-  <h3>TryHackMe SAL1 Security Analyst</h3>
-  <p>Security analyst certification project focused on SOC workflows, alert investigation, defensive operations, security tooling, and practical analyst decision making.</p>
-  <a href="./projects/tryhackme_sal1_security_analyst.html">View project</a>
-</article>
-
-<article class="project-card">
-  <div class="project-meta">
-    <span class="chip">Certification Lab</span>
-    <span class="chip">CEHv13</span>
-  </div>
-  <h3>CEHv13 Academia ELITE Labs</h3>
-  <p>Hands on security lab bundle covering reconnaissance, enumeration, web application testing, cloud security, cryptography, malware concepts, and security tooling.</p>
-  <a href="./projects/cehv13_academia_elite_labs.html">View project</a>
-</article>
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">BEC</span>
-            <span class="chip">Azure Logs</span>
-          </div>
-          <h3>BEC KY Investigation</h3>
-          <p>Business Email Compromise investigation using Azure audit logs, email exports, suspicious inbox rules, and financial fraud indicators.</p>
-          <a href="./projects/btlo_bec_ky_investigation.html">View project</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Certification Labs</span>
-            <span class="chip">CEH</span>
-          </div>
-          <h3>CEHv13 Academia ELITE Labs</h3>
-          <p>Hands on lab bundle covering reconnaissance, enumeration, web application testing, cloud security, cryptography, and security tooling.</p>
-          <a href="./projects/cehv13_academia_elite_labs.html">View project</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Malware</span>
-            <span class="chip">ANY.RUN</span>
-          </div>
-          <h3>Oski Stealc Malware Analysis</h3>
-          <p>Sandbox and threat intelligence analysis of Stealc malware behavior, credential theft, configuration details, and MITRE ATT&CK mapping.</p>
-          <a href="./projects/cyberdefenders_oski_stealc_malware_analysis.html">View project</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Tabletop</span>
-            <span class="chip">Incident Response</span>
-          </div>
-          <h3>APT34 OilRig Tabletop Exercise</h3>
-          <p>Incident response simulation focused on unauthorized email access, lateral movement, containment, recovery, and response decision making.</p>
-          <a href="./projects/tryhackme_apt34_oilrig_tabletop.html">View project</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Tabletop</span>
-            <span class="chip">APT29</span>
-          </div>
-          <h3>APT29 Cozy Bear Tabletop Exercise</h3>
-          <p>Incident response simulation involving unauthorized access, data exfiltration concerns, containment, escalation, and recovery planning.</p>
-          <a href="./projects/tryhackme_apt29_cozy_bear_tabletop.html">View project</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Tabletop</span>
-            <span class="chip">Cloud</span>
-          </div>
-          <h3>UNC3944 Scattered Spider Tabletop Exercise</h3>
-          <p>Data theft tabletop exercise involving administrator misuse, cloud activity, Linux and Mac systems, containment, and team communication.</p>
-          <a href="./projects/tryhackme_unc3944_scattered_spider_tabletop.html">View project</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Threat Intel</span>
-            <span class="chip">Crypto Theft</span>
-          </div>
-          <h3>Tusk InfoStealer Threat Intelligence Lab</h3>
-          <p>Threat intelligence investigation involving InfoStealer activity, malicious infrastructure, IOC extraction, and cryptocurrency wallet movement.</p>
-          <a href="./projects/tusk_infostealer_threat_intel_lab.html">View project</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Professional Project</span>
-            <span class="chip">Tabletop</span>
-          </div>
-          <h3>Attacker Vs Six Defenders Tabletop Exercise</h3>
-          <p>Defensive exercise design focused on attacker actions, defender counters, evidence sources, telemetry, and detection gap identification.</p>
-          <a href="./projects/attacker_vs_six_defenders_tabletop_exercise.html">View project</a>
-        </article>
-
         <article class="project-card">
           <div class="project-meta">
             <span class="chip">Detection Engineering</span>
             <span class="chip">MITRE ATT&CK</span>
           </div>
           <h3>Full MITRE ATT&CK Coverage Map</h3>
-          <p>Sanitized detection engineering project mapping attacker behavior, telemetry, and detection logic across multiple security tools.</p>
-          <a href="./projects/full_mitre_attack_coverage_map.html">View project</a>
+          <p>Sanitized professional detection engineering project mapping attacker behavior to telemetry, detection logic, defensive coverage, and improvement opportunities.</p>
+          <a href="./projects/full_mitre_attack_coverage_map.html">View featured project</a>
         </article>
 
         <article class="project-card">
           <div class="project-meta">
-            <span class="chip">Browser Extension</span>
-            <span class="chip">Credential Theft</span>
+            <span class="chip">Incident Response</span>
+            <span class="chip">HTB CDSA</span>
           </div>
-          <h3>Malicious ChatGPT Browser Extension Analysis</h3>
-          <p>Malicious browser extension analysis covering obfuscation, credential theft, keylogging, cookie access, AES encryption, and exfiltration.</p>
-          <a href="./projects/cyberdefenders_malicious_chatgpt_browser_extension_analysis.html">View project</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Memory Forensics</span>
-            <span class="chip">Volatility</span>
-          </div>
-          <h3>Volatility Reveal Memory Analysis</h3>
-          <p>Endpoint memory forensics focused on suspicious PowerShell activity, remote DLL execution, user context, and malware identification.</p>
-          <a href="./projects/cyberdefenders_volatility_reveal_memory_analysis.html">View project</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Network Forensics</span>
-            <span class="chip">Wireshark</span>
-          </div>
-          <h3>OpenWire Wireshark Analysis</h3>
-          <p>Packet capture investigation of Apache ActiveMQ exploitation, OpenWire traffic, malicious XML retrieval, and reverse shell payload delivery.</p>
-          <a href="./projects/cyberdefenders_openwire_wireshark_analysis.html">View project</a>
+          <h3>HTB CDSA Enterprise Intrusion Analysis</h3>
+          <p>Seven day enterprise intrusion investigation focused on evidence correlation, attack reconstruction, incident response, and professional reporting.</p>
+          <a href="./projects/htb-cdsa-enterprise-intrusion-analysis.html">View featured project</a>
         </article>
 
         <article class="project-card">
@@ -660,75 +410,251 @@
             <span class="chip">SOC</span>
           </div>
           <h3>Microsoft Sentinel Challenge Lab</h3>
+          <p>SOC investigation using Microsoft Sentinel and Log Analytics for incident review, entity analysis, ownership, escalation, and case workflow.</p>
+          <a href="./projects/microsoft_sentinel_challenge_lab.html">View featured project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="chip">Malware Analysis</span>
+            <span class="chip">ANY.RUN</span>
+          </div>
+          <h3>Oski Stealc Malware Analysis</h3>
+          <p>Sandbox and threat intelligence analysis of Stealc malware behavior, credential theft, configuration details, indicators, and MITRE ATT&CK mapping.</p>
+          <a href="./projects/cyberdefenders_oski_stealc_malware_analysis.html">View featured project</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="professional-work">
+      <h2>Professional Security Work — Sanitized Overview</h2>
+      <p class="section-lead">
+        Employer security work often depends on production logs, endpoint data, internal tooling, and sensitive user or business information. To protect that data, this section explains the security responsibilities and investigation concepts I work with without publishing raw employer artifacts.
+      </p>
+
+      <div class="professional-grid">
+        <article class="professional-card">
+          <div class="project-meta">
+            <span class="chip">Current Role</span>
+            <span class="chip">Endpoint Security</span>
+            <span class="chip">Vulnerability Management</span>
+          </div>
+          <h3>CarShield — Security Responsibilities Within Level 1 IT Technician Role</h3>
+          <p>My current responsibilities have expanded beyond traditional support into practical security operations.</p>
+          <ul>
+            <li><strong>Vulnerability management:</strong> perform endpoint vulnerability scans across systems supporting three affiliated companies, document findings, and communicate remediation needs.</li>
+            <li><strong>EDR investigation:</strong> triage and investigate SentinelOne alerts involving malicious endpoint activity, phishing, and vulnerability related events, validate context, document findings, and escalate higher risk activity.</li>
+            <li><strong>Identity and privileged access:</strong> support user lifecycle administration, permissions, MFA, Microsoft Entra PIM, and least privilege access controls.</li>
+            <li><strong>Analyst thinking:</strong> evaluate process and command context, user activity, hashes, affected systems, and available endpoint evidence before determining whether activity requires escalation.</li>
+          </ul>
+          <div class="privacy-note">No production screenshots, endpoint names, IP addresses, internal detection logic, customer data, employee data, or raw CarShield logs are published here.</div>
+        </article>
+
+        <article class="professional-card">
+          <div class="project-meta">
+            <span class="chip">Security Internship</span>
+            <span class="chip">SOC</span>
+            <span class="chip">Detection Engineering</span>
+          </div>
+          <h3>Ascend Learning — Security Operations & Detection Engineering</h3>
+          <p>My Information Security internship provided hands on experience across SOC investigation, phishing analysis, alert tuning, and threat informed detection work.</p>
+          <ul>
+            <li><strong>SIEM operations:</strong> triaged and investigated 10+ security alerts daily, classified events by severity, documented findings, and escalated verified high risk incidents.</li>
+            <li><strong>Phishing and malware analysis:</strong> investigated suspicious emails and malicious attachments using ANY.RUN and VirusTotal.</li>
+            <li><strong>Detection quality:</strong> identified false positive tuning opportunities to reduce alert fatigue and improve analyst efficiency.</li>
+            <li><strong>Detection engineering:</strong> mapped organizational telemetry to MITRE ATT&CK and developed detection logic across multiple security tools.</li>
+          </ul>
+          <a href="./projects/full_mitre_attack_coverage_map.html">View the sanitized MITRE ATT&CK detection engineering project</a>
+          <div class="privacy-note">Only sanitized, non confidential details are included. Internal production data, proprietary detections, credentials, and sensitive organizational information are excluded.</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>All Technical Projects</h2>
+
+      <p class="section-lead">
+        These projects document hands on defensive security work across authorized lab environments, public training platforms, personal research, and sanitized professional experience.
+      </p>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">AI Security</span><span class="chip">HTB Academy</span></div>
+          <h3>HTB AI Security Lab Series</h3>
+          <p>Public Academy study series covering prompt injection, AI data attacks, LLM output attacks, adversarial evasion, AI privacy, AI defense, and AI application security concepts.</p>
+          <a href="./projects/ai-security-lab-series.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">DFIR</span><span class="chip">Windows Logs</span></div>
+          <h3>Deep Blue Investigation</h3>
+          <p>Windows event log investigation involving suspicious process execution, Meterpreter style activity, service creation, and local account persistence.</p>
+          <a href="./projects/btlo_deep_blue_investigation_updated.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Certification Lab</span><span class="chip">HTB CDSA</span></div>
+          <h3>HTB CDSA Enterprise Intrusion Analysis</h3>
+          <p>Hands on defensive security certification project focused on enterprise intrusion analysis, incident response, evidence correlation, and professional reporting.</p>
+          <a href="./projects/htb-cdsa-enterprise-intrusion-analysis.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Certification Lab</span><span class="chip">BTL1</span></div>
+          <h3>Blue Team Level 1 BTL1</h3>
+          <p>Blue team certification lab covering phishing analysis, SIEM investigations, digital forensics, incident response, threat intelligence, and defensive reporting.</p>
+          <a href="./projects/blue-team-level-1-btl1.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Certification Lab</span><span class="chip">CCDL1</span></div>
+          <h3>CCDL1 SOC Analyst Certification</h3>
+          <p>SOC analyst certification lab covering alert triage, cloud log review, AWS log analysis, threat detection, incident workflow, and investigation reporting.</p>
+          <a href="./projects/ccdl1_soc_analyst_certification.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Certification Lab</span><span class="chip">SAL1</span></div>
+          <h3>TryHackMe SAL1 Security Analyst</h3>
+          <p>Security analyst certification project focused on SOC workflows, alert investigation, defensive operations, security tooling, and practical analyst decision making.</p>
+          <a href="./projects/tryhackme_sal1_security_analyst.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Certification Lab</span><span class="chip">CEHv13</span></div>
+          <h3>CEHv13 Academia ELITE Labs</h3>
+          <p>Hands on security lab bundle covering reconnaissance, enumeration, web application testing, cloud security, cryptography, malware concepts, and security tooling.</p>
+          <a href="./projects/cehv13_academia_elite_labs.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">BEC</span><span class="chip">Azure Logs</span></div>
+          <h3>BEC KY Investigation</h3>
+          <p>Business Email Compromise investigation using Azure audit logs, email exports, suspicious inbox rules, and financial fraud indicators.</p>
+          <a href="./projects/btlo_bec_ky_investigation.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Malware</span><span class="chip">ANY.RUN</span></div>
+          <h3>Oski Stealc Malware Analysis</h3>
+          <p>Sandbox and threat intelligence analysis of Stealc malware behavior, credential theft, configuration details, and MITRE ATT&CK mapping.</p>
+          <a href="./projects/cyberdefenders_oski_stealc_malware_analysis.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Tabletop</span><span class="chip">Incident Response</span></div>
+          <h3>APT34 OilRig Tabletop Exercise</h3>
+          <p>Incident response simulation focused on unauthorized email access, lateral movement, containment, recovery, and response decision making.</p>
+          <a href="./projects/tryhackme_apt34_oilrig_tabletop.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Tabletop</span><span class="chip">APT29</span></div>
+          <h3>APT29 Cozy Bear Tabletop Exercise</h3>
+          <p>Incident response simulation involving unauthorized access, data exfiltration concerns, containment, escalation, and recovery planning.</p>
+          <a href="./projects/tryhackme_apt29_cozy_bear_tabletop.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Tabletop</span><span class="chip">Cloud</span></div>
+          <h3>UNC3944 Scattered Spider Tabletop Exercise</h3>
+          <p>Data theft tabletop exercise involving administrator misuse, cloud activity, Linux and Mac systems, containment, and team communication.</p>
+          <a href="./projects/tryhackme_unc3944_scattered_spider_tabletop.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Threat Intel</span><span class="chip">Crypto Theft</span></div>
+          <h3>Tusk InfoStealer Threat Intelligence Lab</h3>
+          <p>Threat intelligence investigation involving InfoStealer activity, malicious infrastructure, IOC extraction, and cryptocurrency wallet movement.</p>
+          <a href="./projects/tusk_infostealer_threat_intel_lab.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Professional Project</span><span class="chip">Tabletop</span></div>
+          <h3>Attacker Vs Six Defenders Tabletop Exercise</h3>
+          <p>Defensive exercise design focused on attacker actions, defender counters, evidence sources, telemetry, and detection gap identification.</p>
+          <a href="./projects/attacker_vs_six_defenders_tabletop_exercise.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Detection Engineering</span><span class="chip">MITRE ATT&CK</span></div>
+          <h3>Full MITRE ATT&CK Coverage Map</h3>
+          <p>Sanitized detection engineering project mapping attacker behavior, telemetry, and detection logic across multiple security tools.</p>
+          <a href="./projects/full_mitre_attack_coverage_map.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Browser Extension</span><span class="chip">Credential Theft</span></div>
+          <h3>Malicious ChatGPT Browser Extension Analysis</h3>
+          <p>Malicious browser extension analysis covering obfuscation, credential theft, keylogging, cookie access, AES encryption, and exfiltration.</p>
+          <a href="./projects/cyberdefenders_malicious_chatgpt_browser_extension_analysis.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Memory Forensics</span><span class="chip">Volatility</span></div>
+          <h3>Volatility Reveal Memory Analysis</h3>
+          <p>Endpoint memory forensics focused on suspicious PowerShell activity, remote DLL execution, user context, and malware identification.</p>
+          <a href="./projects/cyberdefenders_volatility_reveal_memory_analysis.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Network Forensics</span><span class="chip">Wireshark</span></div>
+          <h3>OpenWire Wireshark Analysis</h3>
+          <p>Packet capture investigation of Apache ActiveMQ exploitation, OpenWire traffic, malicious XML retrieval, and reverse shell payload delivery.</p>
+          <a href="./projects/cyberdefenders_openwire_wireshark_analysis.html">View project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span class="chip">Microsoft Sentinel</span><span class="chip">SOC</span></div>
+          <h3>Microsoft Sentinel Challenge Lab</h3>
           <p>SOC investigation lab focused on Microsoft Sentinel incidents, Log Analytics, entity review, incident ownership, and escalation workflow.</p>
           <a href="./projects/microsoft_sentinel_challenge_lab.html">View project</a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Digital Forensics</span>
-            <span class="chip">OSINT</span>
-          </div>
+          <div class="project-meta"><span class="chip">Digital Forensics</span><span class="chip">OSINT</span></div>
           <h3>OSINT and Digital Forensics Cerulean Lab</h3>
           <p>Forensic investigation involving suspicious RDP activity, browser history, Slack usage, Google Drive activity, and Windows Defender logs.</p>
           <a href="./projects/osint_digital_forensics_cerulean_lab.html">View project</a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Reverse Engineering</span>
-            <span class="chip">BlackEnergy 2</span>
-          </div>
+          <div class="project-meta"><span class="chip">Reverse Engineering</span><span class="chip">BlackEnergy 2</span></div>
           <h3>Reverse Malware Engineering BlackEnergy 2 Lab</h3>
           <p>Memory based malware investigation using Volatility 2, malfind, SSDT hooks, driver dumping, and SHA256 enrichment.</p>
           <a href="./projects/reverse_malware_engineering_blackenergy2_lab.html">View project</a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Digital Forensics</span>
-            <span class="chip">Autopsy</span>
-          </div>
+          <div class="project-meta"><span class="chip">Digital Forensics</span><span class="chip">Autopsy</span></div>
           <h3>Countdown Digital Forensics Lab</h3>
           <p>Forensic disk image investigation involving Autopsy, Windows artifacts, messaging data, browser history, thumbnail cache, and SQLite review.</p>
           <a href="./projects/btlo_countdown_digital_forensics_lab.html">View project</a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">OSINT</span>
-            <span class="chip">Threat Intel</span>
-          </div>
+          <div class="project-meta"><span class="chip">OSINT</span><span class="chip">Threat Intel</span></div>
           <h3>Haunted Company Threat Intelligence Lab</h3>
           <p>Threat intelligence investigation involving Base64 decoding, ExifTool metadata, IOC extraction, adversary analysis, and web shell attribution.</p>
           <a href="./projects/osint_threat_intelligence_haunted_company_lab.html">View project</a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">SOC Simulator</span>
-            <span class="chip">Splunk</span>
-          </div>
+          <div class="project-meta"><span class="chip">SOC Simulator</span><span class="chip">Splunk</span></div>
           <h3>Introduction to Phishing SOC Simulator</h3>
           <p>Splunk based SOC simulator lab focused on phishing alerts, suspicious emails, attachment evidence, case reports, and True Positive closure.</p>
           <a href="./projects/tryhackme_phishing_soc_simulator_splunk.html">View project</a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">SOC Simulator</span>
-            <span class="chip">Splunk</span>
-          </div>
+          <div class="project-meta"><span class="chip">SOC Simulator</span><span class="chip">Splunk</span></div>
           <h3>Phishing Unfolding SOC Simulator</h3>
           <p>Live phishing attack simulation involving PowerShell execution, reverse shell behavior, suspicious DNS requests, and case reporting.</p>
           <a href="./projects/tryhackme_phishing_unfolding_soc_simulator_splunk.html">View project</a>
         </article>
 
         <article class="project-card">
-          <div class="project-meta">
-            <span class="chip">Phishing</span>
-            <span class="chip">ANY.RUN</span>
-          </div>
+          <div class="project-meta"><span class="chip">Phishing</span><span class="chip">ANY.RUN</span></div>
           <h3>Real Life Phishing Message Analysis Using ANY.RUN</h3>
           <p>Safe analysis of real phishing messages using ANY.RUN to inspect suspicious links, redirect behavior, attacker intent, and indicators.</p>
           <a href="./projects/anyrun_real_life_phishing_message_analysis.html">View project</a>
@@ -740,17 +666,17 @@
       <h2>Current Direction</h2>
 
       <p class="section-lead">
-        This portfolio is being actively expanded with more blue team investigations, lab writeups, and sanitized detection engineering work. The goal is to show both technical depth and clear communication across defensive cybersecurity domains.
+        This portfolio is being expanded around the work I am doing and studying now: security operations, endpoint investigation, vulnerability management, identity and privileged access, incident response, detection engineering, and AI security. Employer material will remain sanitized and theory focused whenever production evidence cannot be shared safely.
       </p>
     </section>
 
     <section class="notice">
       <strong>Disclosure Notice:</strong>
-      All content in this portfolio is based on authorized labs, public training platforms, personal research, or sanitized professional experience. No confidential employer, customer, or production information is included.
+      All content in this portfolio is based on authorized labs, public training platforms, personal research, or sanitized professional experience. No confidential employer, customer, employee, or production information is included. The AI Security Lab Series documents public training topics only and does not disclose HTB certification exam content.
     </section>
 
     <footer>
-      © Dennis Kontic. Cybersecurity lab portfolio focused on blue team, DFIR, SOC analysis, threat hunting, and detection engineering.
+      © Dennis Kontic. Cybersecurity lab portfolio focused on blue team operations, DFIR, SOC analysis, vulnerability management, endpoint security, detection engineering, and AI security.
     </footer>
   </main>
 </body>
