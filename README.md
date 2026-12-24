@@ -26,8 +26,15 @@ All projects are based on authorized lab environments, public training platforms
 
 ## Professional Security Work — Sanitized
 
-### CarShield
-My current Level 1 IT Technician role includes cybersecurity responsibilities in vulnerability management, SentinelOne EDR alert triage and investigation, IAM lifecycle administration, MFA, Microsoft Entra PIM, and least privilege access controls.
+### Security Analyst — Confidential
+September 2026 – Present
+
+I investigate EDR, SIEM, and DLP alerts, prioritize vulnerabilities, apply patches, and verify remediation. I also configure and integrate security tools, troubleshoot endpoint, network, and identity controls, and work with IT teams and vendors on security projects.
+
+### Level 1 IT Technician — CarShield
+February 2026 – September 2026
+
+I scanned endpoints for vulnerabilities, investigated EDR alerts, and supported account provisioning, MFA, and privileged access.
 
 Because this work involves production systems and sensitive data, the public portfolio describes the investigation concepts and responsibilities without exposing raw logs, endpoint identifiers, internal detection logic, or customer and employee information.
 
